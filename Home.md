@@ -2,4 +2,4 @@
 ## I'm Neelakanthagouda Patil
 |Name|Address|Department|Hobby|
 |----|-------|----------|-----|
-|Supreet
+|Supreet|Dharwad|Mechanical|Badminton|
